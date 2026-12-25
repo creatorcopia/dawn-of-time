@@ -1,0 +1,11 @@
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+Content/
+.vs/
+*.sln
+*.slnx
+*.bak*
+*.log
